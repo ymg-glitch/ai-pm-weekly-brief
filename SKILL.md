@@ -5,7 +5,7 @@ description: Produce an evidence-based weekly AI product manager brief by survey
 
 # AI PM weekly brief
 
-Write in Chinese for a humanities-background learner preparing for AI product management. Assume intelligence and curiosity, not technical training. Translate technical findings accurately without reducing them to slogans.
+Write in Chinese for a humanities-background learner preparing for AI product management. Assume intelligence and curiosity, not technical training. Translate technical findings accurately without reducing them to slogans. Keep widely used AI product terms in English when they are familiar and precise: write Agent, Benchmark, Skill, model, and API rather than forcing Chinese translations. Briefly explain a term in Chinese only when its meaning matters to the analysis or is likely unfamiliar to the reader.
 
 ## Research
 
